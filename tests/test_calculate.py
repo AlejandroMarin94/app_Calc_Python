@@ -1,0 +1,12 @@
+from ..core import Operation, calculate
+
+def test_calculate_suma_positivos():
+    assert calculate(Operation.SUMA, 5, 5) == 10
+
+def test_calculate_suma_negativos():
+    assert calculate(Operation.SUMA, -5, -5)== -10
+
+def test_calculate_suma_decimales():
+    assert calculate(Operation.SUMA, 5.5, 4.5) == 10.0
+
+    
