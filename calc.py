@@ -3,14 +3,20 @@ import sys
 from typing import Optional, List
 
 
+""" Para simplificar la llamada desde la terminal 
+def main() -> None:
+    argv= sys.argv[1:]"""
+
 def main(argv: Optional[List[str]] = None) -> None:
     if argv is None:
         argv = sys.argv[1:]
 
     if len(argv) != 3:
         print("Uso: calc.py <operation> <num1> <num2>")
-        print("Operaciones soportadas: +")
+        print("Operaciones soportadas: +, -")
         sys.exit(1)
+
+        #exit code 1 indica error en los argumentos
 
     op_str, num1_str, num2_str = argv
 
@@ -23,9 +29,13 @@ def main(argv: Optional[List[str]] = None) -> None:
     except ValueError as ve:
         print(f"Error: {ve}")
         sys.exit(2)
+
+        # exit code 2 indica error en el valor de los argumentos
         
     except ZeroDivisionError as ze:
         print(f"Error: {ze}")
         sys.exit(3)
+
+        # exit code 3 indica error de division por cero
 if __name__ == "__main__":
     main()

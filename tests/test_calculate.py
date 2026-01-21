@@ -9,4 +9,13 @@ def test_calculate_suma_negativos():
 def test_calculate_suma_decimales():
     assert calculate(Operation.SUMA, 5.5, 4.5) == 10.0
 
+
+def test_calculate_resta_positivos():
+    assert calculate(Operation.RESTA, 10, 5) == 5
+
+def test_calculate_resta_negativos():
+    assert calculate(Operation.RESTA, -5, -5) == 0
+
+def test_calculate_resta_decimales():
+    assert calculate(Operation.RESTA, 5.5, 2.5) == 3.0
     
