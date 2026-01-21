@@ -29,3 +29,6 @@ def test_calculate_multiplicacion_negativos():
 def test_calculate_multiplicacion_mixtos():
     assert calculate(Operation.MULTIPLICACION, -5, 5) == -25
 
+def test_calculate_potencia():
+    assert calculate(Operation.POTENCIA, 2, 3) == 8
+
