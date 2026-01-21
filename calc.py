@@ -13,7 +13,7 @@ def main(argv: Optional[List[str]] = None) -> None:
 
     if len(argv) != 3:
         print("Uso: calc.py <operation> <num1> <num2>")
-        print("Operaciones soportadas: +, -")
+        print("Operaciones soportadas: +, -, *, ^, /")
         sys.exit(1)
 
         #exit code 1 indica error en los argumentos
