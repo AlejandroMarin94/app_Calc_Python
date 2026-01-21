@@ -38,8 +38,7 @@ def main(argv: Optional[List[str]] = None) -> None:
 
         # exit code 3 indica error de division por cero
 
-        #Esta linea permite ejecutar la funcion sin usar main, usando el nombre del archivo directamente
-
+       
 
         # Esta línea permite ejecutar main() cuando el archivo se ejecuta directamente
         # desde la terminal, pero evita ejecutarlo si el archivo es importado desde otro módulo
