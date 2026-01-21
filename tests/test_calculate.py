@@ -19,3 +19,13 @@ def test_calculate_resta_negativos():
 def test_calculate_resta_decimales():
     assert calculate(Operation.RESTA, 5.5, 2.5) == 3.0
     
+
+def test_calculate_multiplicacion_positivos():
+    assert calculate(Operation.MULTIPLICACION, 5, 5) == 25
+
+def test_calculate_multiplicacion_negativos():
+    assert calculate(Operation.MULTIPLICACION, -5, -5) == 25
+
+def test_calculate_multiplicacion_mixtos():
+    assert calculate(Operation.MULTIPLICACION, -5, 5) == -25
+
