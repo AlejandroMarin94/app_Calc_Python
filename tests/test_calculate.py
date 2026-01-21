@@ -1,3 +1,4 @@
+import pytest
 from ..core import Operation, calculate
 
 def test_calculate_suma_positivos():
@@ -31,4 +32,14 @@ def test_calculate_multiplicacion_mixtos():
 
 def test_calculate_potencia():
     assert calculate(Operation.POTENCIA, 2, 3) == 8
+
+def test_calculate_division_positivos():
+    assert calculate(Operation.DIVISION, 10, 2) == 5
+
+def test_calculate_division_negativos():
+    assert calculate(Operation.DIVISION, -10, -2) == 5
+
+def test_calculate_division_por_cero():
+    with pytest.raises(ZeroDivisionError):
+        calculate(Operation.DIVISION, 10, 0)
 
